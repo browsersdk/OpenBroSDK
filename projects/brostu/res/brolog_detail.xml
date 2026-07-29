@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="940,700" bkcolor="#FF1F1F1F" defaultfontcolor="#FFFFFFFF">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="broLogTitle" height="24" text="SDK 上报日志" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="broLogHint" height="22" text="按 brolog.proto 的 BroLog 结构只读展示。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+
+    <HorizontalLayout height="136" childpadding="12" bkcolor="#FF1F1F1F">
+      <VerticalLayout childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="envId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogEnvId" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="deviceId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogDeviceId" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="level" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogLevel" readonly="true" width="140" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="58" text="code" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogCode" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="categoryId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogCategoryId" readonly="true" width="140" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="58" text="eventId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogEventId" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+      </VerticalLayout>
+
+      <VerticalLayout childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="timestamp" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogTimestamp" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="local time" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogTimeLocal" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="category" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogCategoryName" readonly="true" width="140" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="58" text="event" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogEventName" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="92" text="codeName" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogCodeName" readonly="true" width="140" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="58" text="status" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="broLogStatusName" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+      </VerticalLayout>
+    </HorizontalLayout>
+
+    <Label name="broLogMessageLabel" height="22" text="message:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="broLogMessage" height="72" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+
+    <Label name="broLogExtraLabel" height="22" text="extra:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="broLogExtra" height="150" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+
+    <Label name="broLogRawLabel" height="22" text="raw JSON:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="broLogRaw" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF101010" nativebkcolor="#FF101010" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+
+    <HorizontalLayout height="34" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="broLogStatus" text="Ready" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      <Control/>
+      <Button name="btnBroLogCopyRaw" width="118" text="复制原始 JSON" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnBroLogCopyExtra" width="92" text="复制 extra" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnBroLogClose" width="72" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

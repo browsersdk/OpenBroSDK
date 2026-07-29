@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="980,700" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="cookieEditorTitle" height="24" text="[cookies-edit]" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="cookieEditorEnvIdLabel" width="72" text="envId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="cookieEditorEnvId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      <Label name="cookieEditorNameLabel" width="72" text="名称" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="cookieEditorName" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <Label name="cookieEditorHistoryLabel" height="22" text="Cookie 历史" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <List name="cookieEditorHistoryList" height="210" header="true" vscrollbar="true" hscrollbar="true" contentwidth="940" childpadding="0" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF292929" itemselbkcolor="#FF463689" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF303030">
+      <ListHeader height="28" bkcolor="#FF292929">
+        <ListHeaderItem text="保存时间" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="250"/>
+        <ListHeaderItem text="历史 ID" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="110"/>
+        <ListHeaderItem text="大小" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="100"/>
+        <ListHeaderItem text="Profile" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="130"/>
+        <ListHeaderItem text="MD5" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="300"/>
+      </ListHeader>
+    </List>
+    <HorizontalLayout height="34" childpadding="8" bkcolor="#FF1F1F1F">
+      <Button name="btnCookieGetLocal" width="108" text="Get Local" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnCookieSetLocal" width="108" text="Set Local" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnCookieGetRemote" width="116" text="Get Remote" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnCookieSetRemote" width="116" text="Set Remote" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnCookieHealthCheck" width="126" text="校验 Cookies" textcolor="#FFFFFFFF" bkcolor="#FF463689" bordersize="1" bordercolor="#FF5B49A0" borderround="0,0" align="center" valign="center"/>
+      <Control/>
+    </HorizontalLayout>
+    <Label name="cookieEditorStatusText" height="22" text="" textcolor="#FFD8D8D8" align="left" valign="center"/>
+    <Label name="cookieEditorJsonLabel" height="22" text="cookies JSON 数组" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="cookieEditorJson" minheight="260" text="[]" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" wantreturn="true"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="cookieEditorFooterText" text="" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      <Button name="btnCookieEditorClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

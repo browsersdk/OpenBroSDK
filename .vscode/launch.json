@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BroSTU Debug (Windows)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/brostu.exe",
+      "cwd": "${workspaceFolder}/bin/Debug",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "preLaunchTask": "BroSTU: build Windows Debug"
+    },
+    {
+      "name": "BroSTU Debug (macOS)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/brostu.app/Contents/MacOS/brostu",
+      "cwd": "${workspaceFolder}/bin/Debug",
+      "args": [],
+      "preLaunchTask": "BroSTU: build macOS arm64 Debug"
+    },
+    {
+      "name": "BroSTU Debug (Linux)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/brostu",
+      "cwd": "${workspaceFolder}/bin/Debug",
+      "args": [],
+      "stopAtEntry": false,
+      "MIMode": "gdb",
+      "preLaunchTask": "BroSTU: build Linux Debug"
+    }
+  ]
+}

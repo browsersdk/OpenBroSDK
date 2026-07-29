@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "BroSTU: configure Windows Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "windows-debug"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "BroSTU: build Windows Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "windows-debug", "--target", "brostu"],
+      "dependsOn": "BroSTU: configure Windows Debug",
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "BroSTU: configure macOS arm64 Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "macos-arm64-debug"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "BroSTU: build macOS arm64 Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "macos-arm64-debug", "--target", "brostu"],
+      "dependsOn": "BroSTU: configure macOS arm64 Debug",
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "BroSTU: configure Linux Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "linux-debug"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "BroSTU: build Linux Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "linux-debug", "--target", "brostu"],
+      "dependsOn": "BroSTU: configure Linux Debug",
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

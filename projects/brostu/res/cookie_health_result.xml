@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="860,620" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="cookieHealthTitle" height="24" text="Cookie 健康检查" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="cookieHealthSummary" height="24" text="" textcolor="#FFD8D8D8" align="left" valign="center"/>
+    <RichEdit name="cookieHealthJson" minheight="360" text="{}" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" wantreturn="true"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="cookieHealthStatus" text="" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      <Button name="btnCookieHealthClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

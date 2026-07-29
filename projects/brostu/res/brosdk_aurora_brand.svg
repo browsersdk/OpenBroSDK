@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1366" height="650" viewBox="0 0 1366 650" role="img" aria-labelledby="title desc">
+  <title id="title">BroSDK aurora brand concept</title>
+  <desc id="desc">A dark ocean banner with layered violet, blue and cyan aurora lights behind the BroSDK wordmark.</desc>
+  <defs>
+    <linearGradient id="skyDepth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#02060a"/>
+      <stop offset="36%" stop-color="#061723"/>
+      <stop offset="72%" stop-color="#071323"/>
+      <stop offset="100%" stop-color="#010307"/>
+    </linearGradient>
+    <radialGradient id="skyGlow" cx="61%" cy="78%" r="67%">
+      <stop offset="0%" stop-color="#6bcaff" stop-opacity="0.38"/>
+      <stop offset="32%" stop-color="#214c76" stop-opacity="0.28"/>
+      <stop offset="64%" stop-color="#07111d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#010308" stop-opacity="0.88"/>
+    </radialGradient>
+    <radialGradient id="edgeVignette" cx="54%" cy="48%" r="82%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="58%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="83%" stop-color="#000000" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.92"/>
+    </radialGradient>
+    <radialGradient id="moonPaint" cx="34%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#f2f7ff" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#b8c4d9" stop-opacity="0.82"/>
+      <stop offset="72%" stop-color="#5e6f89" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#1a2639" stop-opacity="0.42"/>
+    </radialGradient>
+    <radialGradient id="moonShade" cx="78%" cy="64%" r="68%">
+      <stop offset="0%" stop-color="#101827" stop-opacity="0.48"/>
+      <stop offset="64%" stop-color="#142034" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizonGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#040711" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#47255c" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#a75dff" stop-opacity="0.58"/>
+      <stop offset="58%" stop-color="#82d9ff" stop-opacity="0.72"/>
+      <stop offset="78%" stop-color="#1cd6cf" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#04101c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="violetVeil" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a1580" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#8d42f4" stop-opacity="0.72"/>
+      <stop offset="63%" stop-color="#d59aff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="magentaVeil" x1="39%" y1="95%" x2="62%" y2="0%">
+      <stop offset="0%" stop-color="#5a2093" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#b862ff" stop-opacity="0.78"/>
+      <stop offset="70%" stop-color="#ffd1ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e7edff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blueVeil" x1="49%" y1="100%" x2="60%" y2="0%">
+      <stop offset="0%" stop-color="#184f93" stop-opacity="0"/>
+      <stop offset="43%" stop-color="#65c5ff" stop-opacity="0.76"/>
+      <stop offset="72%" stop-color="#e8f7ff" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#f7fbff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanVeil" x1="66%" y1="100%" x2="78%" y2="0%">
+      <stop offset="0%" stop-color="#01435c" stop-opacity="0"/>
+      <stop offset="43%" stop-color="#21d9d2" stop-opacity="0.72"/>
+      <stop offset="74%" stop-color="#b9fff5" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="whiteRibbon" x1="600" y1="532" x2="810" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7d55ff" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#d3c8ff" stop-opacity="0.62"/>
+      <stop offset="63%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#75bfff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanRibbon" x1="930" y1="530" x2="1085" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2369b1" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#6df8e6" stop-opacity="0.65"/>
+      <stop offset="78%" stop-color="#d6fff9" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="purpleRibbon" x1="400" y1="516" x2="610" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#55177f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ac52ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2b1542" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071b2b"/>
+      <stop offset="40%" stop-color="#06101b"/>
+      <stop offset="100%" stop-color="#010207"/>
+    </linearGradient>
+    <linearGradient id="moonReflection" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="35%" stop-color="#a7dbff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="veilBlur" x="-24%" y="-22%" width="150%" height="152%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="wideBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="ribbonBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="tinyGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moonGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="moonClip">
+      <circle cx="456" cy="76" r="15.5"/>
+    </clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55 0 0 0 0 0.72 0 0 0 0 1 0 0 0 0.14 0"/>
+    </filter>
+    <style>
+      .headline {
+        fill: #b893ff;
+        font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+        font-size: 36px;
+        font-weight: 300;
+      }
+      .wordmark {
+        fill: #ffffff;
+        font-family: "Arial Rounded MT Bold", "Trebuchet MS", "Microsoft YaHei UI", sans-serif;
+        font-size: 70px;
+        font-weight: 900;
+        letter-spacing: 0;
+      }
+      .copy {
+        fill: #79709c;
+        font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+      }
+      .microcopy {
+        fill: #5f6791;
+        font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+
+  <rect width="1366" height="650" fill="#010307"/>
+  <rect width="1366" height="650" fill="url(#skyDepth)"/>
+  <rect width="1366" height="650" fill="url(#skyGlow)" opacity="0.92"/>
+  <rect width="1366" height="650" filter="url(#grain)" opacity="0.18"/>
+
+  <g opacity="0.82" filter="url(#moonGlow)">
+    <circle cx="456" cy="76" r="15.5" fill="url(#moonPaint)"/>
+    <g clip-path="url(#moonClip)">
+      <circle cx="463" cy="80" r="17" fill="url(#moonShade)" opacity="0.72"/>
+      <ellipse cx="451" cy="70" rx="3.9" ry="2.8" fill="#eef5ff" opacity="0.28"/>
+      <ellipse cx="461" cy="84" rx="5.4" ry="4.2" fill="#243147" opacity="0.34"/>
+      <ellipse cx="458" cy="69" rx="2.4" ry="2" fill="#34445c" opacity="0.32"/>
+      <ellipse cx="448" cy="81" rx="3.1" ry="2.1" fill="#2d3d55" opacity="0.24"/>
+      <ellipse cx="466" cy="73" rx="2.9" ry="2.2" fill="#d8e3f4" opacity="0.16"/>
+      <path d="M443 77 C448 74 451 73 456 75 C462 78 466 78 470 75" fill="none" stroke="#e7f0ff" stroke-width="0.8" opacity="0.2"/>
+    </g>
+    <circle cx="456" cy="76" r="15.5" fill="none" stroke="#cbd8ed" stroke-width="0.9" opacity="0.22"/>
+  </g>
+
+  <g fill="#ffffff">
+    <circle cx="64" cy="58" r="0.8" opacity="0.56"/>
+    <circle cx="126" cy="104" r="1" opacity="0.48"/>
+    <circle cx="174" cy="42" r="0.7" opacity="0.5"/>
+    <circle cx="238" cy="78" r="1.2" opacity="0.62"/>
+    <circle cx="316" cy="43" r="0.9" opacity="0.52"/>
+    <circle cx="384" cy="111" r="0.8" opacity="0.5"/>
+    <circle cx="522" cy="52" r="0.9" opacity="0.58"/>
+    <circle cx="595" cy="121" r="1.2" opacity="0.52"/>
+    <circle cx="665" cy="65" r="0.7" opacity="0.48"/>
+    <circle cx="741" cy="96" r="1.5" opacity="0.82"/>
+    <circle cx="807" cy="55" r="0.7" opacity="0.5"/>
+    <circle cx="884" cy="117" r="1.1" opacity="0.64"/>
+    <circle cx="945" cy="69" r="1.2" opacity="0.72"/>
+    <circle cx="1010" cy="124" r="0.9" opacity="0.56"/>
+    <circle cx="1082" cy="57" r="1.1" opacity="0.7"/>
+    <circle cx="1158" cy="101" r="0.8" opacity="0.55"/>
+    <circle cx="1233" cy="46" r="1.4" opacity="0.78"/>
+    <circle cx="1305" cy="91" r="0.9" opacity="0.56"/>
+    <circle cx="92" cy="184" r="0.7" opacity="0.45"/>
+    <circle cx="159" cy="228" r="1.1" opacity="0.54"/>
+    <circle cx="303" cy="196" r="0.8" opacity="0.5"/>
+    <circle cx="532" cy="212" r="1" opacity="0.52"/>
+    <circle cx="704" cy="188" r="0.7" opacity="0.48"/>
+    <circle cx="853" cy="230" r="1.2" opacity="0.62"/>
+    <circle cx="976" cy="201" r="0.9" opacity="0.56"/>
+    <circle cx="1123" cy="226" r="1.4" opacity="0.78"/>
+    <circle cx="1272" cy="186" r="0.8" opacity="0.5"/>
+    <circle cx="356" cy="366" r="1" opacity="0.36"/>
+    <circle cx="472" cy="404" r="1.2" opacity="0.48"/>
+    <circle cx="594" cy="347" r="1" opacity="0.5"/>
+    <circle cx="676" cy="398" r="1.4" opacity="0.62"/>
+    <circle cx="754" cy="356" r="1.1" opacity="0.6"/>
+    <circle cx="807" cy="432" r="1.2" opacity="0.72"/>
+    <circle cx="998" cy="340" r="1" opacity="0.5"/>
+    <circle cx="1075" cy="386" r="1.1" opacity="0.52"/>
+  </g>
+
+  <g filter="url(#wideBlur)" opacity="0.58">
+    <path d="M330 520 C438 465 508 405 545 308 C578 220 605 129 659 103 C624 217 631 338 745 520 C626 468 489 463 330 520 Z" fill="#5b1b94"/>
+    <path d="M526 528 C654 465 785 411 805 302 C825 191 764 120 796 -8 C883 142 799 287 949 517 C816 472 663 466 526 528 Z" fill="#477fc8"/>
+    <path d="M824 526 C934 458 984 374 1014 251 C1036 159 1067 87 1100 70 C1075 209 1093 341 1218 511 C1095 461 951 466 824 526 Z" fill="#2ccdc7"/>
+  </g>
+
+  <g filter="url(#veilBlur)" opacity="0.95">
+    <path d="M358 521 C474 463 522 382 553 286 C586 185 615 110 660 94 C633 209 632 334 738 519 C628 468 493 468 358 521 Z" fill="url(#violetVeil)" opacity="0.74"/>
+    <path d="M466 525 C574 474 658 425 679 321 C698 225 649 169 700 94 C745 244 704 385 818 517 C715 472 583 470 466 525 Z" fill="url(#magentaVeil)" opacity="0.76"/>
+    <path d="M605 528 C715 473 801 421 818 306 C833 202 773 126 807 -10 C890 147 817 290 958 514 C839 470 711 470 605 528 Z" fill="url(#blueVeil)" opacity="0.76"/>
+    <path d="M830 523 C933 469 997 395 1020 277 C1040 175 1067 92 1103 68 C1082 206 1091 347 1190 511 C1081 463 954 466 830 523 Z" fill="url(#cyanVeil)" opacity="0.76"/>
+    <path d="M1008 488 C1072 412 1114 321 1116 210 C1118 134 1140 67 1171 43 C1210 169 1189 316 1268 479 C1193 432 1101 431 1008 488 Z" fill="url(#cyanVeil)" opacity="0.32"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" opacity="0.88">
+    <path d="M427 521 C509 474 556 392 579 294 C600 202 623 136 662 101" stroke="url(#purpleRibbon)" stroke-width="25" filter="url(#ribbonBlur)" opacity="0.72"/>
+    <path d="M542 522 C640 480 761 426 793 324 C828 214 777 143 812 4" stroke="url(#whiteRibbon)" stroke-width="42" filter="url(#ribbonBlur)" opacity="0.74"/>
+    <path d="M562 522 C653 482 764 430 799 329 C829 243 790 177 823 23" stroke="url(#whiteRibbon)" stroke-width="8" opacity="0.7"/>
+    <path d="M707 517 C801 466 855 413 858 337 C861 255 823 173 867 59" stroke="#b9deff" stroke-width="22" filter="url(#ribbonBlur)" opacity="0.24"/>
+    <path d="M882 521 C972 468 1019 389 1034 281 C1046 195 1068 119 1102 78" stroke="url(#cyanRibbon)" stroke-width="29" filter="url(#ribbonBlur)" opacity="0.62"/>
+    <path d="M1065 466 C1125 390 1145 292 1135 196 C1128 127 1145 74 1174 48" stroke="url(#cyanRibbon)" stroke-width="20" filter="url(#ribbonBlur)" opacity="0.32"/>
+    <path d="M402 521 C496 470 535 392 558 297 C580 203 600 151 630 116" stroke="#1d102c" stroke-width="5" opacity="0.34"/>
+  </g>
+
+  <rect x="0" y="467" width="1366" height="54" fill="url(#horizonGlow)" opacity="0.92"/>
+
+  <g opacity="0.92">
+    <path d="M0 454 C42 442 61 420 97 432 C118 437 124 453 154 449 C181 445 196 430 225 438 C252 445 254 462 284 460 C330 457 361 434 406 447 C438 456 460 476 500 470 L500 533 L0 533 Z" fill="#03070e"/>
+    <path d="M0 452 C37 441 65 424 98 434 C121 442 129 452 159 450 C186 448 201 435 229 440 C257 446 265 461 292 459 C337 456 372 443 408 449" fill="none" stroke="#8fb9e8" stroke-width="2" opacity="0.22"/>
+    <path d="M861 477 C904 463 933 444 972 454 C1009 464 1023 482 1063 472 C1095 464 1119 446 1156 452 C1190 458 1200 475 1238 471 C1281 466 1321 446 1366 462 L1366 533 L861 533 Z" fill="#03070e"/>
+    <path d="M871 475 C908 463 937 450 975 456 C1008 462 1025 477 1065 471 C1097 467 1120 452 1158 454 C1192 458 1204 473 1240 470 C1287 466 1320 455 1366 463" fill="none" stroke="#9fcdf5" stroke-width="2" opacity="0.23"/>
+    <path d="M206 510 C287 485 362 497 430 511 C508 527 584 502 657 511 C721 518 754 525 817 511 C893 494 961 502 1026 514 L1026 535 L206 535 Z" fill="#040812" opacity="0.72"/>
+  </g>
+
+  <rect x="0" y="510" width="1366" height="140" fill="url(#sea)"/>
+  <path d="M0 506 C156 507 248 498 362 507 C506 518 619 500 754 506 C884 512 982 498 1096 506 C1209 513 1295 505 1366 509 L1366 533 L0 533 Z" fill="#05101a"/>
+  <path d="M0 529 C178 523 312 536 506 530 C702 524 903 540 1090 531 C1227 525 1315 532 1366 529" stroke="#1c5e83" stroke-width="1.2" opacity="0.74"/>
+  <path d="M0 512 C205 513 327 506 504 513 C682 520 816 508 1000 511 C1152 514 1247 509 1366 512" stroke="#9acff2" stroke-width="1" opacity="0.24"/>
+
+  <circle cx="796" cy="531" r="12" fill="#ffffff" filter="url(#tinyGlow)"/>
+  <path d="M796 543 C812 576 811 617 802 650 L773 650 C783 615 785 575 796 543 Z" fill="url(#moonReflection)" opacity="0.88"/>
+  <g stroke="#d8f2ff" stroke-linecap="round" opacity="0.28">
+    <path d="M745 562 H835" stroke-width="2"/>
+    <path d="M728 589 H849" stroke-width="1.2"/>
+    <path d="M708 616 H864" stroke-width="1"/>
+  </g>
+
+  <rect width="1366" height="650" fill="url(#edgeVignette)" opacity="0.86"/>
+
+  <g transform="translate(207 159)">
+    <text class="headline" x="0" y="30">Browser Runtime SDK</text>
+    <text class="headline" x="0" y="67">for Trusted Workflows</text>
+
+    <g transform="translate(0 88)">
+      <text class="wordmark" x="0" y="59">BroSDK</text>
+    </g>
+
+    <text class="copy" x="3" y="206">面向浏览器环境、代理网络与运行诊断的开发者 SDK</text>
+    <text class="copy" x="3" y="229">Build, launch and verify every browser workspace with confidence.</text>
+    <text class="microcopy" x="3" y="260">ENV ORCHESTRATION  ·  PROXY DIAGNOSTICS  ·  CALLBACK TRACE</text>
+  </g>
+</svg>

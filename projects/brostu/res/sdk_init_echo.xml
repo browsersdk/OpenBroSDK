@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="880,560" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="sdkInitEchoTitle" height="26" text="SDK 初始化回显" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="sdkInitEchoSummary" height="24" text="SDK 初始化返回：等待回显" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    <RichEdit name="sdkInitEchoJson" readonly="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="sdkInitEchoStatusText" text="敏感字段已脱敏显示。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnSdkInitEchoClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

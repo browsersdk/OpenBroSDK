@@ -1,0 +1,25 @@
+function(GFN_PROJECT_SOURCE_GET INPUT_DIR OUTPUT_HEADERS OUTPUT_SOURCES)
+  file(GLOB_RECURSE NEW_OUTPUT_HEADERS CONFIGURE_DEPENDS
+       "${INPUT_DIR}/*.h" "${INPUT_DIR}/*.hpp")
+  file(GLOB_RECURSE NEW_OUTPUT_SOURCES CONFIGURE_DEPENDS
+       "${INPUT_DIR}/*.c" "${INPUT_DIR}/*.cc" "${INPUT_DIR}/*.cpp"
+       "${INPUT_DIR}/*.cxx")
+
+  set(${OUTPUT_HEADERS} ${NEW_OUTPUT_HEADERS} PARENT_SCOPE)
+  set(${OUTPUT_SOURCES} ${NEW_OUTPUT_SOURCES} PARENT_SCOPE)
+endfunction()
+
+macro(MSVC_USE_PCH TARGET_NAME PCH_HEADER PCH_SOURCE)
+  get_filename_component(PCH_NAME "${PCH_HEADER}" NAME_WE)
+  set(PCH_DIR
+      "${CMAKE_CURRENT_BINARY_DIR}/PCH/${TARGET_NAME}/${CMAKE_CFG_INTDIR}")
+  file(MAKE_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/PCH")
+  set_target_properties(
+    ${TARGET_NAME}
+    PROPERTIES COMPILE_FLAGS
+               "/Yu${PCH_HEADER} /FI${PCH_HEADER} /Fp${PCH_DIR}/${PCH_NAME}.pch")
+  set_source_files_properties("${PCH_SOURCE}"
+                              PROPERTIES COMPILE_FLAGS "/Yc${PCH_HEADER}")
+  set_property(DIRECTORY APPEND PROPERTY ADDITIONAL_MAKE_CLEAN_FILES
+                                         "${PCH_DIR}/${PCH_NAME}.pch")
+endmacro()

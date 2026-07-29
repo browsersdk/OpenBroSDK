@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="840,520" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="userSigRefreshTitle" height="26" text="刷新 userSig" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="userSigRefreshHint" height="22" text="确认后调用 sdk_token_update 刷新 SDK 鉴权信息。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    <Label height="22" text="userSig" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="userSigRefreshToken" height="140" maxchar="32768" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" wantreturn="true"/>
+    <Label height="22" text="请求 JSON" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="userSigRefreshRequestJson" readonly="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="userSigRefreshStatusText" text="userSig 非空，长度控制在 32KB 内。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnUserSigRefreshCancel" width="86" text="取消" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnUserSigRefreshApply" width="110" text="刷新 userSig" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

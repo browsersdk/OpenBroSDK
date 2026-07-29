@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="760,520" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="envCookiesTitle" height="24" text="环境 cookies" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envCookiesEnvIdLabel" width="72" text="envId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envCookiesEnvId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envCookiesNameLabel" width="72" text="名称" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envCookiesName" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <Label name="envCookiesJsonLabel" height="22" text="cookies:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="envCookiesJson" minheight="290" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envCookiesStatusText" text="" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnEnvCookiesClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

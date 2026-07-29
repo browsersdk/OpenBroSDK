@@ -1,0 +1,13 @@
+.bak/
+tmp/
+out/
+bin/
+libs/
+objs/
+vcpkg_installed/
+clangd
+# macOS
+.DS_Store
+.vs/
+**/__pycache__/
+*.pyc

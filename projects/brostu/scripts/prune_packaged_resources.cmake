@@ -1,0 +1,11 @@
+if(NOT DEFINED config OR NOT DEFINED target_dir)
+  message(FATAL_ERROR "config and target_dir are required")
+endif()
+
+if(NOT config STREQUAL "Debug")
+  file(TO_CMAKE_PATH "${target_dir}" _target_dir)
+  set(_res_dir "${_target_dir}/res")
+  if(EXISTS "${_res_dir}")
+    file(REMOVE_RECURSE "${_res_dir}")
+  endif()
+endif()

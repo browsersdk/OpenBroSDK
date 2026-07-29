@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="960,660" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="envCreateTitle" height="26" text="创建环境" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="envCreateHint" height="22" text="填写后端环境创建参数，确认后将调用 EnvCreate。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+
+    <HorizontalLayout sepwidth="6" sepimm="true" childpadding="8" bkcolor="#FF1F1F1F">
+      <VerticalLayout width="500" minwidth="420" childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="主题" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Combo name="diagEnvCreateTopic" height="26" items="proxy|x.com|youtube|amazon|Akamai|Cloudflare" selected="0" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="环境名称" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateName" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="remark" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateRemark" maxchar="512" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="用户 ID" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateCustomerId" maxchar="128" text="testId" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="代理" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="代理桥" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateBridgeProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="系统" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateSystem" width="112" maxchar="64" text="Windows 10" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="48" text="内核" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Combo name="diagEnvCreateKernel" height="26" items="Chromium|Broium|Chrome" selected="2" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="版本" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateKernelVersion" width="112" maxchar="32" text="134" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="48" text="UA" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateUaVersion" maxchar="32" text="134" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="82" text="时区" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateZone" width="112" maxchar="64" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Label width="48" text="语言" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="diagEnvCreateLanguage" maxchar="128" text="zh-CN,zh" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <Control/>
+      </VerticalLayout>
+
+      <VerticalLayout minwidth="360" childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label text="最终请求 JSON" textcolor="#FFFFFFFF" align="left" valign="center"/>
+          <Button name="btnEnvCreateRefreshJson" width="92" text="刷新 JSON" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+        </HorizontalLayout>
+        <RichEdit name="diagEnvCreateJson" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      </VerticalLayout>
+    </HorizontalLayout>
+
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envCreateStatusText" text="确认后将调用 EnvCreate，并刷新环境列表。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnEnvCreateCancel" width="86" text="取消" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnEnvCreateApply" width="96" text="创建" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

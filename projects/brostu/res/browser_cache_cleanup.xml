@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="760,430" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="browserCacheCleanupTitle" height="26" text="清理安装缓存" textcolor="#FFFFFFFF" fontstyle="bold" fontsize="16" align="left" valign="center"/>
+    <Label name="browserCacheCleanupHint" height="40" text="清理 SDK 下载浏览器内核时留下的 .cache 安装缓存。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    <VerticalLayout bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" inset="12,10,12,10" childpadding="8">
+      <HorizontalLayout height="28" childpadding="8" bkcolor="#FF151515">
+        <Label width="70" text="清理范围" textcolor="#FFE7ECEF" align="left" valign="center"/>
+        <Option name="browserCacheCleanupAll" group="browserCacheCleanupMode" width="128" text="全部安装缓存" optionstyle="radio" selected="true" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF64748B" align="left" valign="center"/>
+        <Option name="browserCacheCleanupSelected" group="browserCacheCleanupMode" width="150" text="指定已安装版本" optionstyle="radio" selected="false" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF64748B" align="left" valign="center"/>
+        <Control/>
+        <Button name="btnBrowserCacheCleanupRefresh" width="86" text="刷新" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      </HorizontalLayout>
+      <List name="browserCacheCleanupCoreList" header="false" vscrollbar="true" childpadding="4" inset="16,8,12,8" minheight="188" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF202A2E" itemselbkcolor="#FF151515" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF242424"/>
+      <Label name="browserCacheCleanupStatusText" height="32" text="默认清理 .cache 下所有安装缓存。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    </VerticalLayout>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Control/>
+      <Button name="btnBrowserCacheCleanupClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnBrowserCacheCleanupRun" width="112" text="清理" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="760,560" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="envParamTitle" height="24" text="同步环境诊断参数" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="envParamHint" height="22" text="双击环境列表项后，可把环境 ID 和本次调用参数同步到模块诊断面板。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+
+    <HorizontalLayout name="envParamNameStatusRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamNameLabel" width="72" text="名称" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamName" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      <Label name="envParamStatusLabel" width="58" text="状态" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamStatus" width="110" maxchar="64" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamUpdatedAtRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamUpdatedAtLabel" width="72" text="更新时间" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamUpdatedAt" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamEnvIdLabel" width="72" text="envId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamEnvId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamSerialRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamSerialLabel" width="72" text="serial" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamSerial" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      <Label name="envParamCustomerIdLabel" width="86" text="customerId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamCustomerId" width="180" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamRemarkRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamRemarkLabel" width="72" text="remark" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamRemark" maxchar="512" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamProxyRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamProxyLabel" width="72" text="proxy" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamBridgeProxyRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamBridgeProxyLabel" width="104" text="bridgeProxy" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamBridgeProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamKernelRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamKernelLabel" width="72" text="kernel" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamKernel" width="180" maxchar="64" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      <Label name="envParamKernelVersionLabel" width="104" text="kernelVersion" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamKernelVersion" width="150" maxchar="64" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <HorizontalLayout name="envParamUrlRow" height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamUrlLabel" width="72" text="URL" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="envParamUrl" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+    <Label name="envParamJsonLabel" height="22" text="请求 JSON" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <RichEdit name="envParamRequestJson" minheight="150" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="envParamStatusText" text="确认后会更新模块诊断面板中的 envId、URL 和当前请求 JSON。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnEnvParamCancel" width="86" text="取消" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnEnvParamApply" width="96" text="应用参数" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

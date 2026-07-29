@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="780,460" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="browserInstallTitle" height="26" text="安装浏览器" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="browserInstallHint" height="22" text="选择 SDK 初始化返回的可安装内核，可同时安装多款内核。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+
+    <VerticalLayout childpadding="8" bkcolor="#FF1F1F1F">
+      <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+        <Label width="96" text="安装参数" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <Label text="默认不勾选；[已安装] 表示本地 md5 与线上一致，不能重复安装。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      </HorizontalLayout>
+      <List name="diagBrowserInstallCoreList" header="false" vscrollbar="true" childpadding="4" inset="16,8,12,8" minheight="172" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF202A2E" itemselbkcolor="#FF151515" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF242424"/>
+      <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+        <Label text="安装任务受理后，下载、解压、校验与最终状态以 SDK Callback 为准。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+        <Button name="btnDiagBrowserInstallRefresh" width="86" text="刷新" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+        <Button name="btnDiagBrowserInstall" width="96" text="安装" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+      </HorizontalLayout>
+    </VerticalLayout>
+
+    <VerticalLayout height="92" childpadding="8" bkcolor="#FF1F1F1F">
+      <HorizontalLayout height="24" childpadding="8" bkcolor="#FF1F1F1F">
+        <Label width="92" text="安装进度" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <Label text="来自 SDK Callback。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      </HorizontalLayout>
+      <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+        <Progress name="diagBrowserInstallProgress" min="0" max="100" value="0" textcolor="#FF22C55E" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <Label name="diagBrowserInstallProgressPercent" width="52" text="0%" textcolor="#FFE7ECEF" align="right" valign="center"/>
+      </HorizontalLayout>
+      <Label name="diagBrowserInstallProgressLabel" height="24" text="等待选择版本。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    </VerticalLayout>
+
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="browserInstallStatusText" text="安装进度会同步写入运行日志。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnBrowserInstallClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

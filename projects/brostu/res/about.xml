@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="660,440" bkcolor="#FFF1F5F9">
+  <VerticalLayout inset="10,10,10,8" childpadding="10" bkcolor="#FFF1F5F9">
+    <HtmlWindow name="aboutHtml" src="about.html" bkcolor="#FFF1F5F9"/>
+    <Control height="1" bkcolor="#FFCBD5E1"/>
+    <HorizontalLayout height="34" childpadding="8">
+      <Button name="btnThirdParty" width="108" text="三方库" textcolor="#FF111827" bkcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF94A3B8" focusedtextcolor="#FF111827" hottextcolor="#FF111827" pushedtextcolor="#FF111827" borderround="3,3" align="center" valign="center"/>
+      <Control/>
+      <Button name="btnOk" width="108" text="确定" textcolor="#FF111827" bkcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF94A3B8" focusedtextcolor="#FF111827" hottextcolor="#FF111827" pushedtextcolor="#FF111827" borderround="3,3" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

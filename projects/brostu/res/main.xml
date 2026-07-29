@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Window size="1280,720" bkcolor="#FF696969">
+  <VerticalLayout bkcolor="#FF696969">
+    <VerticalLayout name="xmlFrameNav" height="76" inset="14,7,14,7" childpadding="6" bkcolor="#FF22282A">
+      <HorizontalLayout height="28" childpadding="8" bkcolor="#FF22282A">
+        <Label name="appTitle" width="156" text="BroSDK® 工作台" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <Label name="sectionFeatures" width="64" text="主菜单" textcolor="#FFB8C2CC" align="center" valign="center"/>
+        <Option name="navBasicFeatures" group="mainNav" optionstyle="button" width="104" text="Basic" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF8A2A00" borderround="0,0" align="center" valign="center"/>
+        <Option name="navDiagnostics" group="mainNav" optionstyle="button" width="104" text="模块诊断" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF8A2A00" borderround="0,0" align="center" valign="center"/>
+        <Option name="navCapabilityTests" group="mainNav" optionstyle="button" width="104" text="能力验证" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF8A2A00" borderround="0,0" align="center" valign="center"/>
+        <Option name="navNewFeatures" group="mainNav" optionstyle="button" width="112" text="新能力展示" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF8A2A00" borderround="0,0" align="center" valign="center"/>
+        <Option name="navDeveloperTools" group="mainNav" optionstyle="button" width="112" text="开发者工具" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF8A2A00" borderround="0,0" align="center" valign="center"/>
+        <Control/>
+        <Label name="sectionAbout" width="58" text="关于" textcolor="#FFB8C2CC" align="center" valign="center"/>
+        <Button name="navAbout" width="104" text="关于 BroSTU" textcolor="#FFE7ECEF" bkcolor="#FF2B3336" borderround="0,0" align="center" valign="center"/>
+        <Button name="navThirdParty" width="150" text="三方库引用" textcolor="#FFE7ECEF" bkcolor="#FF2B3336" borderround="0,0" align="center" valign="center"/>
+      </HorizontalLayout>
+      <HorizontalLayout height="28" childpadding="8" bkcolor="#FF22282A">
+        <Label name="sectionLanguage" width="74" text="语言" textcolor="#FFB8C2CC" align="center" valign="center"/>
+        <Option name="navLanguageZhCN" group="languageNav" optionstyle="button" width="76" text="简体中文" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF463689" borderround="0,0" align="center" valign="center"/>
+        <Option name="navLanguageZhTW" group="languageNav" optionstyle="button" width="112" text="繁体中文（台湾）" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF463689" borderround="0,0" align="center" valign="center"/>
+        <Option name="navLanguageEnUS" group="languageNav" optionstyle="button" width="92" text="English (US)" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" bkcolor="#FF2B3336" selectedbkcolor="#FF463689" borderround="0,0" align="center" valign="center"/>
+        <Control/>
+      </HorizontalLayout>
+    </VerticalLayout>
+    <VerticalLayout name="mainContentWithLog" sepheight="-6" sepimm="true" childpadding="6" bkcolor="#FF696969">
+      <TabLayout name="mainTabs" minwidth="720" minheight="420" selectedid="tabBasicFeatures" bkcolor="#FF696969">
+        <VerticalLayout name="tabBasicFeatures" inset="18,16,18,16" childpadding="10" bkcolor="#FF1F1F1F">
+          <HorizontalLayout height="42" childpadding="10" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <Label width="10" text="" bkcolor="#FF8A2A00"/>
+            <VerticalLayout childpadding="2" bkcolor="#FF1F1F1F">
+              <Label text="基础功能" textcolor="#FFFFFFFF" align="left" valign="center" height="22"/>
+              <Label text="环境列表和常用浏览器操作。" textcolor="#FFB8C2CC" align="left" valign="center" height="18"/>
+            </VerticalLayout>
+          </HorizontalLayout>
+          <VerticalLayout name="basicWorkspace" childpadding="8" bkcolor="#FF1F1F1F">
+            <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+              <Label text="SDK 初始化" textcolor="#FFB8C2CC" align="right" valign="center" width="92"/>
+              <Label text="SDK 初始化返回：等待回显" textcolor="#FFD8D8D8" align="left" valign="center" name="environmentInitEcho"/>
+              <Button name="btnRefreshUserSig" width="112" text="刷新 userSig" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnShowSdkInitEcho" width="112" text="初始化回显" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnOpenWorkDir" width="104" text="打开 workDir" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnShowSdkInfoEcho" width="126" text="SDK 运行时回显" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnShowSdkBrowserInfoEcho" width="132" text="浏览器信息回显" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+            </HorizontalLayout>
+            <Label text="正在读取已创建的浏览器环境..." textcolor="#FFD8D8D8" align="left" valign="center" name="capabilityEnvListStatus" height="22" bkcolor="#FF1F1F1F"/>
+            <List name="environmentList" header="true" vscrollbar="true" hscrollbar="true" contentwidth="1600" childpadding="0" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF292929" itemselbkcolor="#FF463689" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF303030">
+              <ListHeader height="28" bkcolor="#FF292929">
+                <ListHeaderItem text="环境 ID" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="210"/>
+                <ListHeaderItem text="名称" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="150"/>
+                <ListHeaderItem text="内核" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="96"/>
+                <ListHeaderItem text="版本" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="92"/>
+                <ListHeaderItem text="主题" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="88"/>
+                <ListHeaderItem text="代理" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="180"/>
+                <ListHeaderItem text="Bridge" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="180"/>
+                <ListHeaderItem text="用户 ID" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="130"/>
+                <ListHeaderItem text="批量启动" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="100"/>
+                <ListHeaderItem text="启动前清理" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="112"/>
+                <ListHeaderItem text="操作" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="230"/>
+              </ListHeader>
+            </List>
+            <VerticalLayout height="64" childpadding="4" bkcolor="#FF1F1F1F">
+              <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label text="第 1 / 1 页 · 共 0 条 · 每页 20 条" textcolor="#FFD8D8D8" align="left" valign="center" name="environmentListPageInfo" width="260" bkcolor="#FF1F1F1F"/>
+                <Control/>
+                <Label text="环境 ID" textcolor="#FFB8C2CC" align="right" valign="center" width="66"/>
+                <Edit name="environmentSearchEnvId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" width="220"/>
+                <Button name="btnSearchEnvList" width="72" text="定位" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnClearEnvSearch" width="72" text="清除" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnRefreshEnvList" width="72" text="刷新" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnSyncEnvCache" width="92" text="同步缓存" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnBatchOpenSelectedEnvs" width="92" text="批量启动" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnPrevEnvPage" width="72" text="上一页" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnNextEnvPage" width="72" text="下一页" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+              <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                <Control/>
+                <Button name="btnShowBrowserInstallCacheCleanup" width="112" text="清理安装缓存" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnShowBrowserInstall" width="112" text="安装浏览器" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnShowEnvCreate" width="92" text="创建环境" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnCleanupEnvCache" width="92" text="清理" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+            </VerticalLayout>
+          </VerticalLayout>
+        </VerticalLayout>
+        <VerticalLayout name="tabDiagnostics" inset="18,16,18,16" childpadding="10" bkcolor="#FF1F1F1F">
+          <HorizontalLayout height="42" childpadding="10" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <Label width="10" text="" bkcolor="#FF8A2A00"/>
+            <VerticalLayout childpadding="2" bkcolor="#FF1F1F1F">
+              <Label text="Diagnostics" textcolor="#FFFFFFFF" align="left" valign="center" height="22"/>
+              <Label text="Proxy diagnostics only: routing, egress, DNS, and proxy auth." textcolor="#FFB8C2CC" align="left" valign="center" height="18"/>
+            </VerticalLayout>
+          </HorizontalLayout>
+          <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+            <Label text="Proxy Diagnostics" textcolor="#FFFFFFFF" align="left" valign="center" name="diagnosticPageTitle" width="140"/>
+            <Label text="Checks proxy routing, egress connectivity, DNS, and proxy auth." textcolor="#FFD8D8D8" align="left" valign="center" name="diagnosticPageStatus"/>
+          </HorizontalLayout>
+          <TabLayout name="diagnosticTabs" selectedid="diagnosticTabProxy" bkcolor="#FF1F1F1F">
+            <VerticalLayout name="diagnosticTabProxy" childpadding="8" bkcolor="#FF1F1F1F">
+              <HorizontalLayout height="34" childpadding="8" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030">
+                <Label width="132" text="网络检测" textcolor="#FFFFFFFF" textpadding="10,0,0,0" align="left" valign="center"/>
+                <Label text="NetworkDiagnostics / proxy bridge URL probe" textcolor="#FFB8C2CC" align="left" valign="center"/>
+              </HorizontalLayout>
+              <HorizontalLayout name="diagNetDiagSplit" sepwidth="6" sepimm="true" childpadding="10" bkcolor="#FF1F1F1F">
+                <VerticalLayout width="438" minwidth="380" childpadding="6" bkcolor="#FF1F1F1F">
+                  <Label height="22" text="控件区" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                  <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+                    <Label width="82" text="代理" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                    <Edit name="diagNetDiagProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                  </HorizontalLayout>
+                  <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+                    <Label width="82" text="代理桥" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                    <Edit name="diagNetDiagBridgeProxy" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                  </HorizontalLayout>
+                  <HorizontalLayout height="26" childpadding="6" bkcolor="#FF1F1F1F">
+                    <Label width="82" text="URL" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                    <Edit name="diagNetDiagUrl" maxchar="2048" text="https://myip.ipipv.com" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                  </HorizontalLayout>
+                  <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                    <Control/>
+                    <Button name="btnDiagSystemProxy" width="120" text="检测系统代理" textcolor="#FFFFFFFF" bkcolor="#FF2F3437" bordersize="1" bordercolor="#FF4B5563" borderround="0,0" align="center" valign="center"/>
+                    <Button name="btnDiagNetDiag" width="104" text="开始检测" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                  </HorizontalLayout>
+                </VerticalLayout>
+                <VerticalLayout childpadding="6" bkcolor="#FF1F1F1F">
+                  <HorizontalLayout height="24" childpadding="8" bkcolor="#FF1F1F1F">
+                    <Label width="118" text="诊断进度" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                    <Label text="按执行阶段输出代理、Bridge、DNS、TCP、认证与 URL Probe 细节。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+                  </HorizontalLayout>
+                  <HorizontalLayout height="24" childpadding="8" bkcolor="#FF1F1F1F">
+                    <Progress name="diagNetDiagProgress" min="0" max="100" value="0" textcolor="#FF22C55E" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                    <Label name="diagNetDiagProgressPercent" width="52" text="0%" textcolor="#FFE7ECEF" align="right" valign="center"/>
+                  </HorizontalLayout>
+                  <Label name="diagNetDiagProgressLabel" height="22" text="等待左侧参数。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+                  <RichEdit name="diagNetDiagTrace" readonly="true" rich="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                </VerticalLayout>
+              </HorizontalLayout>
+            </VerticalLayout>
+          </TabLayout>
+        </VerticalLayout>
+        <VerticalLayout name="tabCapabilityTests" inset="18,16,18,16" childpadding="10" bkcolor="#FF1F1F1F">
+          <HorizontalLayout height="42" childpadding="10" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <Label width="10" text="" bkcolor="#FF8A2A00"/>
+            <VerticalLayout childpadding="2" bkcolor="#FF1F1F1F">
+              <Label text="Feature Validation" textcolor="#FFFFFFFF" align="left" valign="center" height="22"/>
+              <Label text="Validate CDP calls against a running environment." textcolor="#FFB8C2CC" align="left" valign="center" height="18"/>
+            </VerticalLayout>
+          </HorizontalLayout>
+          <VerticalLayout name="diagnosticTabEnvCommand" childpadding="8" bkcolor="#FF1F1F1F">
+            <HorizontalLayout height="34" childpadding="8" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030">
+              <Label width="132" text="环境操作" textcolor="#FFFFFFFF" textpadding="10,0,0,0" align="left" valign="center"/>
+              <Label text="BrowserCommand / CDP passthrough for a running environment" textcolor="#FFB8C2CC" align="left" valign="center"/>
+            </HorizontalLayout>
+            <HorizontalLayout name="diagEnvCommandSplit" sepwidth="6" sepimm="true" childpadding="10" bkcolor="#FF1F1F1F">
+              <VerticalLayout width="438" minwidth="360" childpadding="6" bkcolor="#FF1F1F1F">
+                <Label height="22" text="控制区" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                  <Label width="104" text="环境 ID" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                  <Edit name="diagEnvCommandId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                </HorizontalLayout>
+                <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                  <Label width="104" text="method" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                  <Combo name="diagEnvCommandMethod" height="26" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+                </HorizontalLayout>
+                <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                  <Label width="104" text="sessionId" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                  <Edit name="diagEnvCommandSessionId" maxchar="256" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                </HorizontalLayout>
+                <Label height="22" text="params:" textcolor="#FFB8C2CC" align="left" valign="center"/>
+                <RichEdit name="diagEnvCommandParams" minheight="120" text="{}" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                  <Button name="btnDiagEnvCommandRefreshJson" width="92" text="刷新 JSON" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                  <Control/>
+                  <Button name="btnDiagEnvCommandExecute" width="86" text="执行" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                </HorizontalLayout>
+              </VerticalLayout>
+              <VerticalLayout childpadding="6" bkcolor="#FF1F1F1F">
+                <HorizontalLayout height="24" childpadding="8" bkcolor="#FF1F1F1F">
+                  <Label width="118" text="最终请求 JSON" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                  <Label text="左侧参数会实时生成 sdk_browser_command 请求。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+                </HorizontalLayout>
+                <RichEdit name="diagEnvCommandRequestJson" minheight="150" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                <Label height="22" text="执行结果" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                <RichEdit name="diagEnvCommandResult" readonly="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              </VerticalLayout>
+            </HorizontalLayout>
+          </VerticalLayout>
+        </VerticalLayout>
+        <VerticalLayout name="tabNewFeatures" inset="18,16,18,16" childpadding="10" bkcolor="#FF1F1F1F">
+          <HorizontalLayout height="42" childpadding="10" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <Label width="10" text="" bkcolor="#FF8A2A00"/>
+            <VerticalLayout childpadding="2" bkcolor="#FF1F1F1F">
+              <Label text="MCP能力测试" textcolor="#FFFFFFFF" align="left" valign="center" height="22"/>
+              <Label text="确定性验证 Global MCP 与 Single-Env BrowserOS MCP。" textcolor="#FFB8C2CC" align="left" valign="center" height="18"/>
+            </VerticalLayout>
+            <Label name="mcpTestStatus" width="260" text="等待输入 envId。" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" textpadding="10,0,10,0" align="left" valign="center"/>
+          </HorizontalLayout>
+          <VerticalLayout name="mcpDeterministicWorkbench" height="214" minheight="188" childpadding="6" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+              <Label width="90" text="Suite" textcolor="#FFB8C2CC" align="right" valign="center"/>
+              <Combo name="mcpSuite" width="188" height="26" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+              <Label width="82" text="Upload" textcolor="#FFB8C2CC" align="right" valign="center"/>
+              <Edit name="mcpUploadFixture" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              <Button name="btnMcpGenerateFixture" width="92" text="生成 fixture" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnMcpRunAll" width="86" text="Run All" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnMcpRunSelectedSuite" width="104" text="Run Selected" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnMcpStopRun" width="72" text="Stop" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnMcpCopyReport" width="92" text="Copy Report" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              <Button name="btnMcpOpenReport" width="94" text="Open Report" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+            </HorizontalLayout>
+            <HorizontalLayout height="26" childpadding="8" bkcolor="#FF1F1F1F">
+              <Option name="mcpFailedOnly" width="112" text="仅看失败" optionstyle="checkbox" selected="false" cancelselected="true" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF64748B" bkcolor="#FF1F1F1F" align="left" valign="center"/>
+              <Label name="mcpMatrixSummary" text="P/F/U/S: 0/0/0/0" textcolor="#FFB8C2CC" align="left" valign="center"/>
+            </HorizontalLayout>
+            <HorizontalLayout name="mcpDeterministicSplit" sepwidth="6" sepimm="true" childpadding="8" bkcolor="#FF1F1F1F">
+              <List name="mcpCaseList" width="680" header="true" vscrollbar="true" hscrollbar="true" contentwidth="1120" childpadding="0" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF292929" itemselbkcolor="#FF463689" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF303030">
+                <ListHeader height="28" bkcolor="#FF292929">
+                  <ListHeaderItem text="状态" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="84"/>
+                  <ListHeaderItem text="Suite" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="108"/>
+                  <ListHeaderItem text="Case" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="260"/>
+                  <ListHeaderItem text="耗时" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="70"/>
+                  <ListHeaderItem text="摘要" textcolor="#FFFFFFFF" bkcolor="#FF292929" width="560"/>
+                </ListHeader>
+              </List>
+              <RichEdit name="mcpCaseDetail" readonly="true" text="选择或运行测试后显示请求、响应和断言。" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+            </HorizontalLayout>
+          </VerticalLayout>
+          <HorizontalLayout name="mcpTestSplit" sepwidth="6" sepimm="true" childpadding="10" bkcolor="#FF1F1F1F">
+            <VerticalLayout width="438" minwidth="380" childpadding="6" bkcolor="#FF1F1F1F">
+              <Label height="22" text="连接" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="104" text="Scope" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                <Combo name="mcpManualScope" height="26" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+              </HorizontalLayout>
+              <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="104" text="环境 ID" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                <Edit name="mcpEnvId" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              </HorizontalLayout>
+              <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="104" text="Session" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                <Edit name="mcpSessionId" maxchar="256" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              </HorizontalLayout>
+              <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                <Button name="btnMcpHealth" width="84" text="Health" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnMcpInitialize" width="92" text="Initialize" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnMcpToolsList" width="86" text="Tools" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnMcpCloseSession" width="100" text="Close Session" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+              <Label height="22" text="Tool Call" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="104" text="tool" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                <Combo name="mcpToolName" height="26" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" textpadding="8,0,20,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF292929" itemseltextcolor="#FFFFFFFF" itemselbkcolor="#FF463689" itemhottextcolor="#FFFFFFFF" itemhotbkcolor="#FF303030"/>
+              </HorizontalLayout>
+              <Label height="22" text="arguments JSON" textcolor="#FFB8C2CC" align="left" valign="center"/>
+              <RichEdit name="mcpArgumentsJson" minheight="130" text="{}" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                <Button name="btnMcpTemplate" width="96" text="填入模板" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Button name="btnMcpPreview" width="96" text="刷新预览" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+                <Control/>
+                <Button name="btnMcpToolCall" width="96" text="调用 Tool" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+              <Label height="22" text="Agent Script" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="104" text="script" textcolor="#FFB8C2CC" align="right" valign="center"/>
+                <Edit name="mcpScriptPath" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+                <Button name="btnMcpScriptBrowse" width="62" text="浏览" textcolor="#FFFFFFFF" bkcolor="#FF2B3336" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+              <Label height="22" text="script arguments" textcolor="#FFB8C2CC" align="left" valign="center"/>
+              <RichEdit name="mcpScriptArgs" minheight="70" text="--baidu-demo --baidu-random-count 5 --baidu-report -" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              <HorizontalLayout height="30" childpadding="8" bkcolor="#FF1F1F1F">
+                <Control/>
+                <Button name="btnMcpRunScript" width="96" text="执行脚本" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+              </HorizontalLayout>
+            </VerticalLayout>
+            <VerticalLayout childpadding="6" bkcolor="#FF1F1F1F">
+              <HorizontalLayout height="24" childpadding="8" bkcolor="#FF1F1F1F">
+                <Label width="118" text="请求预览" textcolor="#FFFFFFFF" align="left" valign="center"/>
+                <Label text="initialize 后自动保存 Mcp-Session-Id；其他请求会带 session。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+              </HorizontalLayout>
+              <RichEdit name="mcpRequestPreview" minheight="160" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+              <Label height="22" text="响应" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <RichEdit name="mcpResponseJson" readonly="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+            </VerticalLayout>
+          </HorizontalLayout>
+        </VerticalLayout>
+        <VerticalLayout name="tabDeveloperTools" inset="18,16,18,16" childpadding="12" bkcolor="#FF151515">
+          <Control height="24"/>
+          <HorizontalLayout height="58" childpadding="10" bkcolor="#FF1F1F1F" bordersize="1" bordercolor="#FF303030">
+            <Label width="14" text="" bkcolor="#FF0F766E"/>
+            <VerticalLayout childpadding="4" bkcolor="#FF1F1F1F">
+              <Label height="26" text="开发者工具" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <Label height="20" text="调试控制台、请求模板、事件追踪和开发辅助工具正在打磨中。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+            </VerticalLayout>
+            <Label width="118" text="即将开放" textcolor="#FFFFFFFF" bkcolor="#FF0F766E" align="center" valign="center"/>
+          </HorizontalLayout>
+          <HorizontalLayout height="108" childpadding="10" bkcolor="#FF22282A" bordersize="1" bordercolor="#FF303030">
+            <Label width="180" text="敬请期待" textcolor="#FFFFFFFF" bkcolor="#FF0F766E" align="center" valign="center"/>
+            <VerticalLayout childpadding="8" bkcolor="#FF22282A">
+              <Label height="28" text="这里将成为排查、调试和集成 BroSDK 的开发工作台。" textcolor="#FFFFFFFF" align="left" valign="center"/>
+              <Label height="24" text="请求模板" textcolor="#FFE7ECEF" bkcolor="#FF2B3336" textpadding="12,0,0,0" align="left" valign="center"/>
+              <Label height="24" text="事件追踪" textcolor="#FFE7ECEF" bkcolor="#FF2B3336" textpadding="12,0,0,0" align="left" valign="center"/>
+              <Label height="24" text="诊断辅助" textcolor="#FFE7ECEF" bkcolor="#FF2B3336" textpadding="12,0,0,0" align="left" valign="center"/>
+            </VerticalLayout>
+          </HorizontalLayout>
+          <Control/>
+        </VerticalLayout>
+      </TabLayout>
+      <VerticalLayout name="sharedLogPane" height="260" minheight="240" maxheight="520" childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="72" text="运行日志" textcolor="#FFFFFFFF" align="left" valign="center"/>
+          <Label name="sharedLogStatus" text="记录所有页面操作、SDK 日志、SDK Callback 与 WebSocket 推送。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+          <Button name="btnSharedClearLog" width="72" text="清空" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="6" bkcolor="#FF1F1F1F">
+          <Label width="44" text="搜索" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="sharedLogSearchKeyword" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+          <Option name="sharedLogReportOnly" width="142" text="只显示上报日志" optionstyle="checkbox" selected="true" cancelselected="true" textcolor="#FFE7ECEF" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF64748B" bkcolor="#FF1F1F1F" align="left" valign="center"/>
+          <Button name="btnSharedClearSearch" width="58" text="清除" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+        </HorizontalLayout>
+        <List name="sharedLog" header="true" vscrollbar="true" hscrollbar="true" contentwidth="1680" childpadding="0" bkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0" itemtextcolor="#FFFFFFFF" itembkcolor="#FF151515" itemhotbkcolor="#FF292929" itemselbkcolor="#FF463689" itemseltextcolor="#FFFFFFFF" itemlinecolor="#FF303030">
+          <ListHeader height="28" bkcolor="#FF292929">
+            <ListHeaderItem width="76" text="时间" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="92" text="代码" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="112" text="短标识" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="92" text="事件ID" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="180" text="事件类型" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="72" text="上报" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem width="260" text="消息简述" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+            <ListHeaderItem text="消息详情" textcolor="#FFFFFFFF" bkcolor="#FF292929"/>
+          </ListHeader>
+        </List>
+      </VerticalLayout>
+    </VerticalLayout>
+  </VerticalLayout>
+</Window>

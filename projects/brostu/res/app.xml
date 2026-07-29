@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<app name="BroSDK® 工作台" fontface="Noto Sans CJK SC" fontfacewindows="Microsoft YaHei UI" fontfacemacos="PingFang SC" fontfacelinux="Noto Sans CJK SC">
+  <frame type="sdi" name="main" title="BroSDK® 工作台" size="auto" center="true" xml="main.xml">
+    <statusbar text="就绪" fields="1" bkcolor="#FF463689" textcolor="#FFFFFFFF" flat="true" sizegrip="false" border="none"/>
+    <menu name="features" text="主菜单">
+      <item name="basicFeatures" text="Basic" checkable="true"/>
+      <item name="diagnostics" text="模块诊断" checkable="true"/>
+      <item name="capabilityTests" text="能力验证" checkable="true"/>
+      <item name="newFeatures" text="新能力展示" checkable="true"/>
+      <item name="developerTools" text="开发者工具" checkable="true"/>
+    </menu>
+    <menu name="languageMenu" text="语言">
+      <item name="languageZhCN" text="简体中文" checkable="true"/>
+      <item name="languageZhTW" text="繁体中文（台湾）" checkable="true"/>
+      <item name="languageEnUS" text="English (US)" checkable="true"/>
+    </menu>
+    <menu name="aboutMenu" text="关于">
+      <item name="about" id="aboutDialog" text="关于"/>
+      <item name="thirdParty" text="三方库引用"/>
+    </menu>
+  </frame>
+  <dialog name="init" title="BroSDK® 工作台" size="auto" center="true" xml="login.xml"/>
+</app>

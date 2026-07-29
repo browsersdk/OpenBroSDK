@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "cheshirekow.cmake-format",
+    "llvm-vs-code-extensions.vscode-clangd",
+    "ms-vscode.cmake-tools",
+    "ms-vscode.cpptools",
+    "vadimcn.vscode-lldb"
+  ]
+}

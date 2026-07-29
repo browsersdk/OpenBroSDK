@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="880,560" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="sdkInfoEchoTitle" height="26" text="SDK 运行时回显" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="sdkInfoEchoSummary" height="24" text="SDK 运行时返回：等待回显" textcolor="#FFB8C2CC" align="left" valign="center"/>
+    <RichEdit name="sdkInfoEchoJson" readonly="true" textcolor="#FFE8E8E8" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="sdkInfoEchoStatusText" text="来自 sdk_info 的运行时 JSON 回显。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnSdkInfoEchoRefresh" width="86" text="刷新" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnSdkInfoEchoClose" width="86" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

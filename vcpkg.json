@@ -1,0 +1,21 @@
+{
+  "name": "brostu",
+  "version-semver": "1.0.0",
+  "dependencies": [
+    {
+      "name": "fmt",
+      "version>=": "12.1.0"
+    },
+    {
+      "name": "dlfcn-win32",
+      "platform": "windows"
+    },
+    "openssl",
+    "sqlite3",
+    {
+      "name": "wxwidgets",
+      "version>=": "3.3.1#1"
+    }
+  ],
+  "builtin-baseline": "c2aeddd80357b17592e59ad965d2adf65a19b22f"
+}

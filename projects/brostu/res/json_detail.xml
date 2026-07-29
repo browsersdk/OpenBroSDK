@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="900,620" bkcolor="#FF1F1F1F" defaultfontcolor="#FFFFFFFF">
+  <VerticalLayout inset="10,10,10,10" childpadding="10" bkcolor="#FF1F1F1F">
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="jsonDetailTitle" width="110" text="日志详情" textcolor="#FFFFFFFF" align="left" valign="center"/>
+      <Control/>
+      <Option name="jsonWrapLines" width="104" text="多行显示" selected="true" cancelselected="true" textcolor="#FFD8D8D8" selectedtextcolor="#FFFFFFFF" bordercolor="#FF606060" align="left" valign="center"/>
+      <Button name="btnJsonRaw" width="72" text="原始" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnJsonFormat" width="100" text="格式化 JSON" textcolor="#FFFFFFFF" bkcolor="#FF463689" bordersize="1" bordercolor="#FF5B49A0" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnJsonMinify" width="92" text="压缩 JSON" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+    <JsonViewer name="jsonDetailViewer" mode="raw" wraplines="true" textcolor="#FFE8E8E8" bkcolor="#FF101010" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    <HorizontalLayout height="34" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="jsonDetailStatus" text="Ready" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      <Control/>
+      <Button name="btnJsonCopy" width="88" text="复制数据" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnJsonClose" width="72" text="关闭" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>

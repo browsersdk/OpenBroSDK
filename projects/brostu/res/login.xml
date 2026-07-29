@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- brostu init dialog driven by libwxui -->
+<Window width="560" bkcolor="#FF1F1F1F">
+	<VerticalLayout inset="0,0,0,0" childpadding="0" bkcolor="#FF1F1F1F">
+		<Control height="80" bkcolor="#FF1F1F1F" bkimage="input_1_login.png"/>
+		<HorizontalLayout inset="0,0,0,0" childpadding="0" bkcolor="#FF1F1F1F">
+			<VerticalLayout inset="10,15,10,15" childpadding="12" bkcolor="#FF1F1F1F">
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="sdkPathLabel" width="96" text="SDK 路径" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="sdkLibraryPath" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="apiBaseUrlLabel" width="96" text="API 地址" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="sdkApiUrl" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="workDirLabel" width="96" text="工作目录" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="workDir" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="extsDirLabel" width="96" text="extsDir" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="extsDir" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="logoPathLabel" width="96" text="logoPath" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="logoPath" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="portLabel" width="96" text="本地端口" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="port" width="120" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="autoUpdateKernelLabel" width="96" text="内核更新策略" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Option name="autoUpdateKernelDefault" group="autoUpdateKernel" width="112" text="跟随后端配置" optionstyle="radio" selected="true" textcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF" bordercolor="#FF8A8A8A"/>
+						<Option name="autoUpdateKernelOff" group="autoUpdateKernel" width="112" text="禁止自动更新" optionstyle="radio" selected="false" textcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF" bordercolor="#FF8A8A8A"/>
+						<Option name="autoUpdateKernelOn" group="autoUpdateKernel" width="112" text="允许自动更新" optionstyle="radio" selected="false" textcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF" bordercolor="#FF8A8A8A"/>
+						<Control/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="34" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="logOptionLabel" width="96" text="运行选项" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Option name="verbose" width="100" text="详细日志" optionstyle="radio" selected="false" cancelselected="true" textcolor="#FFFFFFFF" selectedtextcolor="#FFFFFFFF" bordercolor="#FF8A8A8A"/>
+						<Control/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="apiKeyLabel" width="96" text="apiKey" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="apiKey" maxchar="0" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="24" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Label name="userSigLabel" width="96" text="userSig" textcolor="#FFFFFFFF" align="right" valign="center"/>
+						<Edit name="userSig" maxchar="32768" bkcolor="#FF292929" textcolor="#FFFFFFFF" bordersize="1" bordercolor="#FF303030" borderround="0,0" nativebkcolor="#FF292929"/>
+						<Control width="48"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="1" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<Control width="540" height="1" bkcolor="#FF303030"/>
+					<Control/>
+				</HorizontalLayout>
+				<HorizontalLayout height="30" childpadding="0" bkcolor="#FF1F1F1F">
+					<Control/>
+					<HorizontalLayout width="540" childpadding="5" bkcolor="#FF1F1F1F">
+						<Control/>
+						<Button name="btnOk" width="100" text="初始化" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+					</HorizontalLayout>
+					<Control/>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</HorizontalLayout>
+		<Label name="loginStatus" height="24" text="就绪" textcolor="#FFFFFFFF" bkcolor="#FF463689" textpadding="8,0,0,0" align="left" valign="center"/>
+	</VerticalLayout>
+</Window>

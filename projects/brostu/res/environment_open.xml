@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="920,760" bkcolor="#FF1F1F1F">
+  <VerticalLayout inset="16,14,16,14" childpadding="8" bkcolor="#FF1F1F1F">
+    <Label name="openEnvTitle" height="26" text="打开环境" textcolor="#FFFFFFFF" align="left" valign="center"/>
+    <Label name="openEnvHint" height="22" text="确认打开参数后，将调用 BrowserOpen。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+
+    <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label width="88" text="环境信息" textcolor="#FFB8C2CC" align="right" valign="center"/>
+      <Edit name="openEnvDataCompact" readonly="true" maxchar="0" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+    </HorizontalLayout>
+
+    <HorizontalLayout sepwidth="6" sepimm="true" childpadding="10" bkcolor="#FF1F1F1F">
+      <VerticalLayout width="520" minwidth="440" childpadding="4" vscrollbar="true" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="环境 ID" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvEnvId" readonly="true" maxchar="128" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="remark" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvRemark" readonly="true" maxchar="512" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="proxy" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvProxy" readonly="true" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="bridgeProxy" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvBridgeProxy" readonly="true" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="forward" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvForward" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label width="88" text="bridge" textcolor="#FFB8C2CC" align="right" valign="center"/>
+          <Edit name="openEnvBridge" maxchar="2048" text="" textcolor="#FFFFFFFF" bkcolor="#FF292929" nativebkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        </HorizontalLayout>
+
+        <Label height="20" text="args:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <RichEdit name="openEnvArgs" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <Label height="20" text="urls:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <RichEdit name="openEnvUrls" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <Label height="20" text="yunConfig:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <RichEdit name="openEnvYunConfig" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <Label height="20" text="config:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+        <RichEdit name="openEnvConfig" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <HorizontalLayout height="20" childpadding="4" bkcolor="#FF1F1F1F">
+          <Label width="78" text="extensions:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+          <Option name="openEnvExtensionsEnabled" width="72" text="启用" optionstyle="checkbox" selected="false" cancelselected="true" textcolor="#FFD8D8D8" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF606060" align="left" valign="center"/>
+        </HorizontalLayout>
+        <RichEdit name="openEnvExtensions" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <HorizontalLayout height="20" childpadding="4" bkcolor="#FF1F1F1F">
+          <Label width="62" text="cookies:" textcolor="#FFFFFFFF" align="left" valign="center"/>
+          <Option name="openEnvCookiesEnabled" width="72" text="启用" optionstyle="checkbox" selected="false" cancelselected="true" textcolor="#FFD8D8D8" selectedtextcolor="#FFFFFFFF" selectedbkcolor="#FF8A2A00" bordercolor="#FF606060" align="left" valign="center"/>
+        </HorizontalLayout>
+        <RichEdit name="openEnvCookies" height="50" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+      </VerticalLayout>
+
+      <VerticalLayout minwidth="320" childpadding="6" bkcolor="#FF1F1F1F">
+        <HorizontalLayout height="28" childpadding="8" bkcolor="#FF1F1F1F">
+          <Label text="最终请求 JSON" textcolor="#FFFFFFFF" align="left" valign="center"/>
+          <Button name="btnOpenEnvValidateJson" width="104" text="验证 JSON" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+        </HorizontalLayout>
+        <RichEdit name="openEnvRequestJson" readonly="true" textcolor="#FFFFFFFF" bkcolor="#FF151515" nativebkcolor="#FF151515" bordersize="1" bordercolor="#FF303030" borderround="0,0"/>
+        <Label height="64" text="确认时会校验并格式化左侧 JSON 字段，最终发送右侧组装后的 BrowserOpen 请求。" textcolor="#FFB8C2CC" align="left" valign="center"/>
+      </VerticalLayout>
+    </HorizontalLayout>
+
+    <HorizontalLayout height="32" childpadding="8" bkcolor="#FF1F1F1F">
+      <Label name="openEnvStatusText" text="请确认打开参数。" textcolor="#FFD8D8D8" align="left" valign="center"/>
+      <Button name="btnOpenEnvCancel" width="86" text="取消" textcolor="#FFFFFFFF" bkcolor="#FF292929" bordersize="1" bordercolor="#FF303030" borderround="0,0" align="center" valign="center"/>
+      <Button name="btnOpenEnvApply" width="110" text="打开环境" textcolor="#FFFFFFFF" bkcolor="#FF8A2A00" bordersize="1" bordercolor="#FF6F2100" borderround="0,0" align="center" valign="center"/>
+    </HorizontalLayout>
+  </VerticalLayout>
+</Window>
